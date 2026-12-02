@@ -1,0 +1,1 @@
+this is first basic program using javascript 
