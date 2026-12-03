@@ -33,6 +33,7 @@ body{
         box-shadow: 0 0 1rem rgba(0,0,0,0.5) ;
         font-size: 8vmin;
         color: #7A8B99;
+        background-color: azure;
     }
     #reset{
         padding: 1rem;
@@ -41,4 +42,23 @@ body{
         border-radius: 1rem;
         border: none;
 
+    }
+    #newb{
+        padding: 1rem;
+        font-size: 1.23rem;
+        background-color: #9BA0BC;
+        border-radius: 1rem;
+        border: none;
+
+    }
+    #msg{
+        color: black;
+        font-size: 8vmin;
+
+    }
+    .msg-con{
+        height: 30vmin;
+    }
+    .hide{
+        display: none;
     }
